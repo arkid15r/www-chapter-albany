@@ -26,7 +26,7 @@ Washington Avenue, Albany, NY 12222
 **Theme:** *Confessions of a Recovering Software Developer: Analytical
 Engines, Parking Tickets, and Cybersecurity*
 
-Welcome to Open Web Application Security Project (OWASP) Albany
+Welcome to Open Worldwide Application Security Project (OWASP) Albany
 Chapter's first meeting\! OWASP is a worldwide not-for-profit charitable
 organization focused on improving the security of software. Our mission
 is to make software security visible so that individuals and
